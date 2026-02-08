@@ -1,12 +1,11 @@
 {
-  "name": "@whenmoon-afk/memory-mcp",
+  "name": "@iflow-mcp/whenmoon-afk-memory-mcp",
   "version": "3.0.0",
   "description": "Brain-inspired memory for AI agents - MCP server",
   "type": "module",
   "main": "./dist/index.js",
   "bin": {
-    "memory-mcp": "./dist/index.js",
-    "memory-mcp-install": "./install.js"
+    "iflow-mcp_whenmoon-afk-memory-mcp": "./dist/index.js"
   },
   "files": [
     "dist/",

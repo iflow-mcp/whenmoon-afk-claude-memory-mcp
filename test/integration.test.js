@@ -35,9 +35,8 @@ describe('Package Integrity', () => {
     const pkg = JSON.parse(readFileSync(packagePath, 'utf-8'));
 
     expect(pkg.bin).toBeDefined();
-    // v2.4.0: bin points to server, installer is separate
-    expect(pkg.bin['memory-mcp']).toBe('./dist/index.js');
-    expect(pkg.bin['memory-mcp-install']).toBe('./install.js');
+    // Modified for iflow: bin points to server with new name
+    expect(pkg.bin['iflow-mcp_whenmoon-afk-memory-mcp']).toBe('./dist/index.js');
   });
 
   it('should include required files in package', () => {
